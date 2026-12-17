@@ -8,3 +8,6 @@
 *.log
 /zsh/.zcompdump*
 /dms/session.json
+
+/kitty/dank-theme.conf
+/kitty/dank-tabs.conf
