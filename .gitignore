@@ -1,0 +1,10 @@
+/.backup*
+/.aws/
+/.agents/
+/.codex/
+.env
+.env.*
+*.swp
+*.log
+/zsh/.zcompdump*
+/dms/session.json

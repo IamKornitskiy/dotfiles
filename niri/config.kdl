@@ -1,0 +1,68 @@
+hotkey-overlay {
+    skip-at-startup
+}
+
+input {
+    keyboard {
+        xkb {
+            layout "us,ru"
+            options "grp:alt_shift_toggle"
+        }
+    }
+    touchpad {
+        tap
+    }
+}
+
+layout {
+    gaps 12
+    background-color "#242437"
+    focus-ring {
+        width 2
+        active-color "#cba6f7"
+        inactive-color "#45475a"
+    }
+    shadow {
+        on
+        softness 20
+        spread 1
+        offset x=0 y=5
+        color "#11111b80"
+    }
+}
+
+include "dms/colors.kdl"
+
+window-rule {
+    geometry-corner-radius 10
+    clip-to-geometry true
+}
+
+spawn-at-startup "dms" "run"
+spawn-at-startup "/usr/libexec/xfce-polkit"
+
+binds {
+    Mod+Shift+Slash { show-hotkey-overlay; }
+    Mod+Return { spawn "kitty"; }
+    Mod+D { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
+    Mod+A { spawn "dms" "ipc" "call" "control-center" "toggle"; }
+    Mod+Comma { spawn "dms" "ipc" "call" "settings" "focusOrToggle"; }
+    Mod+E { spawn "thunar"; }
+    Mod+L { spawn "swaylock" "-c" "1e1e2e"; }
+    Mod+Q { close-window; }
+    Mod+V { toggle-window-floating; }
+    Mod+C { center-window; }
+    Mod+O { toggle-overview; }
+    Mod+Left { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Up { focus-workspace-up; }
+    Mod+Down { focus-workspace-down; }
+    Mod+Shift+Left { move-column-left; }
+    Mod+Shift+Right { move-column-right; }
+    Mod+Shift+Up { move-column-to-workspace-up; }
+    Mod+Shift+Down { move-column-to-workspace-down; }
+    Mod+F { maximize-column; }
+    Mod+Shift+F { fullscreen-window; }
+    Print { screenshot; }
+    Mod+Shift+E { quit; }
+}

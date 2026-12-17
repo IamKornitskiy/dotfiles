@@ -1,0 +1,17 @@
+{
+    "layer": "top",
+    "margin": "8 12 0 12",
+    "height": 32,
+    "modules-left": ["niri/workspaces"],
+    "modules-center": ["niri/window"],
+    "modules-right": ["pulseaudio", "network", "clock", "tray"],
+    "spacing": 0,
+    "niri/window": { "max-length": 48 },
+    "pulseaudio": { "format": "♪ {volume}%", "format-muted": "Без звука" },
+    "network": {
+        "format-wifi": "{essid}",
+        "format-ethernet": "LAN",
+        "format-disconnected": "Нет сети"
+    },
+    "clock": { "format": "{:%H:%M}", "tooltip-format": "{:%d.%m.%Y}" }
+}

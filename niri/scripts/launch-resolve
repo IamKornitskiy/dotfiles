@@ -1,0 +1,5 @@
+#!/bin/sh
+case ":${XDG_CURRENT_DESKTOP:-}:" in
+    *:niri:*) "$HOME/.local/libexec/niri-resolve-dialog" & ;;
+esac
+exec /opt/resolve/bin/resolve "$@"

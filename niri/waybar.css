@@ -1,0 +1,26 @@
+* {
+    font-family: "Noto Sans", sans-serif;
+    font-size: 13px;
+    min-height: 0;
+}
+window#waybar {
+    background: #181825;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 10px;
+}
+#workspaces { padding: 3px 5px; }
+#workspaces button {
+    color: #bac2de;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    box-shadow: none;
+    padding: 0 9px;
+}
+#workspaces button:hover { background: #313244; }
+#workspaces button.active { background: #cba6f7; color: #181825; font-weight: bold; }
+#window { color: #bac2de; }
+#pulseaudio, #network, #tray, #clock { padding: 0 10px; }
+#clock { color: #cba6f7; font-family: "FiraCode Nerd Font", monospace; font-weight: bold; }
+#pulseaudio.muted, #network.disconnected { color: #f9e2af; }
